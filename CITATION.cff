@@ -33,4 +33,6 @@ keywords:
   - eco-epidemiological model
   - reproduction number
   - habitat degradation
-# doi: 10.5281/zenodo.XXXXXXX   # <-- insert the Zenodo DOI once the deposit is published
+doi: 10.5281/zenodo.24798814   # concept DOI (all versions)
+repository-code: "https://github.com/hsulbaran/andes-hantavirus-maule"
+url: "https://doi.org/10.5281/zenodo.24798814"
